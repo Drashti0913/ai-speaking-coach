@@ -1,0 +1,6 @@
+streamlit>=1.40
+requests>=2.32
+librosa>=0.10
+soundfile>=0.12
+numpy
+azure-cognitiveservices-speech>=1.40
