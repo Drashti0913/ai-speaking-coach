@@ -1,8 +1,11 @@
 # AI Speaking Coach
 
-Record your "Tell me about yourself" answer and get measured feedback on
-pace, filler words, pauses, vocal energy and unclear words, plus a stronger
-version of your answer spoken back clearly.
+**Live demo:** https://ai-speaking-coach.streamlit.app
+
+Practice interview questions out loud and get measured feedback on pace,
+filler words, pauses, vocal energy and word-level pronunciation clarity, plus
+content and grammar feedback and a stronger version of your answer spoken
+back clearly.
 
 ## Status
 - [x] Record in the browser and transcribe (Deepgram, keyterm hints for names)
@@ -11,7 +14,7 @@ version of your answer spoken back clearly.
 - [x] Content, grammar and a stronger answer (Gemini), spoken back (Azure TTS)
 - [x] 20 interview questions in 5 sets, question-aware feedback (STAR etc.)
 - [x] Practice session table, usage limits
-- [ ] Deploy (Streamlit Community Cloud)
+- [x] Deployed on Streamlit Community Cloud
 
 ## Run locally
 ```bash
